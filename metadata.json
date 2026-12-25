@@ -1,0 +1,6 @@
+{
+  "name": "FieldWave",
+  "description": "Standalone peer-to-peer walkie-talkie and end-to-end encrypted voice chat app for Android and web.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
