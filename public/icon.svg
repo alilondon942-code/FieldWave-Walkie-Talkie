@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#111315" />
+  <rect x="24" y="24" width="464" height="464" rx="88" fill="none" stroke="#262A30" stroke-width="6" />
+  <!-- Radio antenna and body glyph -->
+  <rect x="184" y="102" width="22" height="72" rx="11" fill="#EA580C" />
+  <rect x="148" y="164" width="216" height="248" rx="44" fill="#1C2026" stroke="#343A43" stroke-width="8" />
+  <!-- Signal arc wave -->
+  <path d="M268 128c24 0 44 18 46 41" fill="none" stroke="#EA580C" stroke-width="14" stroke-linecap="round" />
+  <path d="M268 92c44 0 80 34 83 77" fill="none" stroke="#EA580C" stroke-width="14" stroke-linecap="round" opacity="0.65" />
+  <!-- PTT circular button -->
+  <circle cx="256" cy="264" r="54" fill="#EA580C" />
+  <circle cx="256" cy="264" r="30" fill="#111315" opacity="0.18" />
+  <!-- Speaker grille lines -->
+  <line x1="196" y1="354" x2="316" y2="354" stroke="#9CA3AF" stroke-width="12" stroke-linecap="round" />
+  <line x1="214" y1="382" x2="298" y2="382" stroke="#6B7280" stroke-width="12" stroke-linecap="round" />
+</svg>
