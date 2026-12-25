@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas-dark: #0e1012;
+  --color-surface-dark: #16191d;
+  --color-raised-dark: #1e2228;
+  --color-signal: #ea580c;
+  --color-signal-hover: #f97316;
+  --color-signal-dim: #9a3412;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0px, env(safe-area-inset-top));
+}
+
+/* Tactile PTT button subtle radial grain */
+.ptt-surface {
+  background-image: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.14), rgba(0, 0, 0, 0.16) 72%);
+}
+
+.dark .ptt-bezel {
+  background-image: linear-gradient(145deg, #232830 0%, #14171b 100%);
+}
+
+.ptt-bezel {
+  background-image: linear-gradient(145deg, #ffffff 0%, #e5e7eb 100%);
+}
+
+/* Subtle anodized speaker grille texture */
+.speaker-grille {
+  background-image: radial-gradient(circle, currentColor 1.15px, transparent 1.25px);
+  background-size: 7px 7px;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle custom scrollbars */
+.field-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.field-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.field-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 999px;
+}
+.field-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.42);
+}
